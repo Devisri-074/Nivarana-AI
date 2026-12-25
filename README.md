@@ -537,7 +537,7 @@ NIVARANA AI aims to help manufacturing industries:
 
 ## Project Information
 
-**Project Name:** NIVARANA AI
+**Project Name:** Nivarana AI
 
 **Domain:** Artificial Intelligence | Machine Learning | Industrial Automation | Predictive Maintenance
 
