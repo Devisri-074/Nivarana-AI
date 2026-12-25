@@ -543,7 +543,7 @@ NIVARANA AI aims to help manufacturing industries:
 
 **Application Type:** Full-Stack AI-Powered Web Application
 
-**Repository:** https://github.com/Devisri-074/NIVARANA-AI
+**Repository:** https://github.com/Devisri-074/Nivarana-AI
 
 ---
 
